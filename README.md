@@ -4,6 +4,8 @@
 
 > A curated list of resources for traveling in Croatia, covering official portals, transport, region guides, island ferries, national parks, and digital nomad resources.
 
+Croatia is a stunning Southeastern European destination renowned for its medieval walled cities along the Adriatic coast, intricate island archipelagos, and national park waterfalls. This list is intended for coastal travelers, sailing enthusiasts, historical architecture explorers, and island hoppers.
+
 ## Contents
 
 - [Official & Planning](#official--planning)
